@@ -1,0 +1,2 @@
+actores
+diagrama de contexto
