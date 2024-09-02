@@ -7,4 +7,4 @@ pagina donde se subirán los boletines
 encargada de revisar el boletín resultante
 ### Paginas Web
 de donde la IA obtendrá la información para hacer los boletines
-diagrama de contexto
+# diagrama de contexto
