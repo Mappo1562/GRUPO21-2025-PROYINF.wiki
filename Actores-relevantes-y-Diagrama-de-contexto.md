@@ -1,4 +1,4 @@
-#actores relevantes:
+# actores relevantes:
 ### operador:
 Es la persona que va a manipular la IA que generara los boletines
 ### Web de FIA:
