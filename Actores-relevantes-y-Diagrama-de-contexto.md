@@ -1,10 +1,10 @@
 # actores relevantes:
 ### operador
-Es la persona que va a manipular la IA que generara los boletines
+Es la persona que va a manipular la IA (ingresando el input) que generara los boletines
 ### Web de FIA
 pagina donde se subirán los boletines
 ### Bibliotecóloga
 encargada de revisar el boletín resultante
 ### Paginas Web
-de donde la IA obtendrá la información para hacer los boletines
+La IA obtendrá la información de aquí para hacer los boletines
 # diagrama de contexto
