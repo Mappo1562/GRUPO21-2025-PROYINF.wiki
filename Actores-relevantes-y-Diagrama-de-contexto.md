@@ -10,5 +10,5 @@ Encargada de revisar el boletín resultante
 ### Paginas Web
 La IA obtendrá la información de aquí para hacer los boletines
 # Diagrama de contexto
-![image](https://github.com/user-attachments/assets/54afde18-83b8-4716-9613-101e0212e982)
+![image](https://github.com/user-attachments/assets/ce85e95a-dfd1-4722-84a7-6dbbc73c645e)
 
