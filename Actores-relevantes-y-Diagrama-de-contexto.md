@@ -1,4 +1,4 @@
-# actores relevantes:
+# Actores relevantes:
 ## Internos
 ### Operador
 Es la persona que va a manipular la IA (ingresando el input) que generara los boletines
