@@ -6,6 +6,8 @@ Es la persona que va a manipular la IA (ingresando el input) que generara los bo
 Página donde se subirán los boletines
 ### Bibliotecóloga
 Encargada de revisar el boletín resultante
+### Administrador
+Es la persona que creará las cuentas de los operadores y bibliotecólogas; también publicará los boletines en la página de la FIA
 ## Externos
 ### Páginas Web
 La IA obtendrá la información de aquí para hacer los boletines
