@@ -1,5 +1,5 @@
 ### Historia de Usuario 1: 
-![image](https://github.com/user-attachments/assets/408d5be9-dbfd-43ed-ae77-60293d908352)
+![image](https://github.com/user-attachments/assets/35abbfcd-fa9d-4932-bdc9-68a2f657645b)
 ### Historia de Usuario 2: 
 ![image](https://github.com/user-attachments/assets/cf98a856-d9a9-4061-813b-0d49f54c0e33)
 ### Historia de Usuario 3:
