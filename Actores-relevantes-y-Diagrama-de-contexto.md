@@ -12,5 +12,5 @@ Es la persona que creará las cuentas de los operadores y bibliotecólogas; tamb
 ### Páginas Web
 La IA obtendrá la información de aquí para hacer los boletines
 # Diagrama de contexto
-![image](https://github.com/user-attachments/assets/68ebe907-7a69-4675-85b5-6ba289c9cae4)
+![image](https://github.com/user-attachments/assets/7be0ad32-29a0-47cb-9a70-461bdb0420cd)
 
