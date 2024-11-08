@@ -1,4 +1,4 @@
-Para nuestra página utilizamos la API openweathermap.org, ya que sentimos que esta puede ser útil para que los trabajadores estén informados del clima ya que nos permite ver la temperatura de la zona.
+Para nuestra página utilizamos la API openweathermap.org porque brinda información precisa y actualizada, lo cual es esencial para mantener a los trabajadores informados sobre el clima en su zona. Esto ayuda no solo a mejorar sus actividades diarias, sino que también aporta a la seguridad y bienestar de los mismo ya que les da la posibilidad de anticipar condiciones meteorológicas adversas.
 
 ## Implementación
 Para implementar el api anclamos la key proporcionada por la misma página web y seguimos las instrucciones del desarrollador
