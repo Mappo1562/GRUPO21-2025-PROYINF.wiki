@@ -6,4 +6,7 @@
 ![image](https://github.com/user-attachments/assets/3920de84-b360-45da-aeff-179d0280f013)
 ### Historia de Usuario 4:
 ![image](https://github.com/user-attachments/assets/cf27c920-157d-4d0b-b1d0-b6391f91a951)
+### Historia de Usuario 5:
+![image](https://github.com/user-attachments/assets/6453c885-b1dd-46e8-aa8e-ee79eef56c84)
+
 
