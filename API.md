@@ -3,7 +3,8 @@ Para nuestra página utilizamos la API openweathermap.org porque brinda informac
 ## Implementación
 Para implementar el api anclamos la key proporcionada por la misma página web y seguimos las instrucciones del desarrollador
 
-### Llamada a la API
+Llamada a la API
 ```
 http://api.openweathermap.org/data/2.5/forecast?id=524901&appid={API key}
 ```
+Parámetros
