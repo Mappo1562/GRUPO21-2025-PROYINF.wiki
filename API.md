@@ -9,4 +9,4 @@ http://api.openweathermap.org/data/2.5/forecast?id=524901&appid={API key}
 ```
 Parámetros
 
-`appid` _Obligatorio_   Tu clave API única
+`appid` <span style="color:gray;">Obligatorio</span> Tu clave API única
