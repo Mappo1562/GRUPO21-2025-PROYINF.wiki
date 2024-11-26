@@ -19,7 +19,7 @@ Roles:
 
 ![image](https://github.com/user-attachments/assets/e4f4e28e-b15c-43d9-b3cd-01fa06d56cf6)
 
-Como grupo, llegamos a la conclusión de que NO se cumplieron los objetivos planteados inicialmente. El objetivo fue crear una pagina que funcionara con inteligencia artificial para crear boletines. Lo que si logramos fue crear un esqueleto de como la pagina debería funcionar según el objetivo planteado anteriormente. Podemos responder a la pregunta de ¿Fue un éxito el proyecto? con un NO.
+Como grupo, llegamos a la conclusión de que NO se cumplieron los objetivos planteados inicialmente. El objetivo fue crear una pagina que funcionara con inteligencia artificial para crear boletines. Lo que si logramos fue crear un esqueleto de como la pagina debería funcionar según el objetivo planteado anteriormente. También el diseño frontend de la pagina tampoco esta implementado de manera estéticamente bonita. Podemos responder a la pregunta de ¿Fue un éxito el proyecto? con un NO.
 
 Los principales puntos que influyeron en la respuesta anterior que fue no se implemento al IA dentro de la pagina, la cual era el pilar fundamental para el funcionamiento del proyecto.
 
