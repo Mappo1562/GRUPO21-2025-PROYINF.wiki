@@ -18,3 +18,4 @@ Como grupo, llegamos a la conclusión de que NO se cumplieron los objetivos plan
 
 Los principales puntos que influyeron en la respuesta anterior que fue no se implemento al IA dentro de la pagina, la cual era el pilar fundamental para el funcionamiento del proyecto.
 
+[Video de Resultados Finales](https://www.youtube.com/watch?v=pP5ILqjH-Xg) 
