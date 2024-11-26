@@ -12,6 +12,11 @@ HU 5 lograda, se simula la publicación de boletín a la pagina oficial de la FI
 
 HU 6 lograda, se muestra correctamente el clima de Santiago.
 
+Roles:
+* Administrador: Se encarga de administrar las cuentas y subir boletines a la pagina oficial de la FIA
+* Operador: Se encarga de solicitar boletines a las "IA"
+* Bibliotecóloga: Se encarga de revisar, modificar y aprobar los boletines resultantes de la "IA"
+
 ![image](https://github.com/user-attachments/assets/e4f4e28e-b15c-43d9-b3cd-01fa06d56cf6)
 
 Como grupo, llegamos a la conclusión de que NO se cumplieron los objetivos planteados inicialmente. El objetivo fue crear una pagina que funcionara con inteligencia artificial para crear boletines. Lo que si logramos fue crear un esqueleto de como la pagina debería funcionar según el objetivo planteado anteriormente. Podemos responder a la pregunta de ¿Fue un éxito el proyecto? con un NO.
