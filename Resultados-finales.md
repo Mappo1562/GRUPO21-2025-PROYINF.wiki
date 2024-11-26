@@ -1,6 +1,6 @@
 **Aspectos trabajados finales**
 
-Se logró ordenar los boletines por fecha de elaboración HU1.
+Se logró ordenar los boletines por fecha de elaboración HU1, sin embargo, esto no se específica.
 
 HU 2 lograda 
 
