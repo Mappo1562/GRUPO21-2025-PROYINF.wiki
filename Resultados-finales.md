@@ -1,6 +1,6 @@
 **Aspectos trabajados finales**
 
-Se logró ordenar los boletines por fecha de elaboración HU 1 lograda
+Se logró ordenar los boletines por fecha de elaboración HU1.
 
 HU 2 lograda (criterio de aceptación 1 hay que revisarlo porque sgy no ta logrado)
 
