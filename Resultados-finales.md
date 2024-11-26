@@ -2,7 +2,7 @@
 
 Se logró ordenar los boletines por fecha de elaboración HU1.
 
-HU 2 lograda (criterio de aceptación 1 hay que revisarlo porque sgy no ta logrado)
+HU 2 lograda 
 
 HU 3 lograda
 
