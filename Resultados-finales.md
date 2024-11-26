@@ -2,15 +2,15 @@
 
 Se logró ordenar los boletines por fecha de elaboración HU1, sin embargo, esto no se específica.
 
-HU 2 lograda 
+HU 2 lograda, pero, no como teníamos planeado inicialmente. Ahora el operador deberá ingresar solo u titulo y un texto con las especificaciones necesarias.
 
-HU 3 lograda
+HU 3 lograda, se cumple correctamente el inicio de sesión.
 
-HU 4 lograda
+HU 4 lograda, el administrador efectivamente puede crear y borrar cuentas.
 
-HU 5 en proceso
+HU 5 lograda, se simula la publicación de boletín a la pagina oficial de la FIA.
 
-HU 6 lograda
+HU 6 lograda, se muestra correctamente el clima de Santiago.
 
 ![image](https://github.com/user-attachments/assets/e4f4e28e-b15c-43d9-b3cd-01fa06d56cf6)
 
