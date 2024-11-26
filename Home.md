@@ -4,4 +4,3 @@
 *  [Modelo de dominio](Modelo-de-dominio)
 *  [Diagramas de secuencia](Diagramas-de-secuencia)
 *  [API](API)
-*  [Resultados finales](Resultados finales)
