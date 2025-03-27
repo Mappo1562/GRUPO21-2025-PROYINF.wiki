@@ -20,3 +20,4 @@ Para alcanzar el siguiente estado en Way of Working podemos realizar las siguien
 2. Definir roles y responsabilidades
 3. Establecer herramientas de trabajo
 
+### Riesgos
