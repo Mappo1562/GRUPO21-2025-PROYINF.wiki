@@ -21,7 +21,7 @@ Para alcanzar el siguiente estado en Way of Working podemos realizar las siguien
 3. Establecer herramientas de trabajo
 
 ### Riesgos
-1. Poca Productividad
+1. Falta de tiempo 
 * Descripción: Este riesgo se refiere a no cumplir con los objetivos en el tiempo estimado, ya sea por mala coordinación u otras razones.
 * Objetivo afectado: El objetivo afectado por este riesgo es el de la productividad, ya que, influye en la calidad del producto y en el tiempo esperado de entrega.
 * Impacto: Medio
@@ -37,7 +37,7 @@ Para alcanzar el siguiente estado en Way of Working podemos realizar las siguien
 * Medidas de Mitigación: Una forma de mitigación de este riesgo es crear objetivos fáciles de entender.
 * Estado de Riesgo: No activo
 
-3. Falta de tiempo
+3. Poca Productividad
 * Descripción: Este riesgo se refiere a la escasez de tiempo dentro de los plazos puestos al inicio del desarrollo.
 * Objetivo afectado: El objetivo afectado por este riesgo es la coordinación y la organización dentro del equipo de trabajo.
 * Impacto: Alto
