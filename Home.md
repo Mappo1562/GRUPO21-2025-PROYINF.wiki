@@ -7,4 +7,4 @@
 *  [Resultados finales](Resultados-finales)
 
 # Wiki grupo 21 (Ingeniería de Software)
-* [Autoevaluación del estado del proyecto, basado en SEMAT](Autoevaluacion-del-estado-del-proyecto,-basado-en-SEMAT)
+* [Autoevaluación del estado del proyecto, basado en SEMAT](Autoevaluacion-SEMAT)
