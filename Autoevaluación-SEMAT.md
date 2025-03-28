@@ -9,16 +9,15 @@ Los dos Alphas que consideramos más prioritarios corresponden a "Requirements" 
 * Requirements: Lo consideramos esencial al ser lo que se espera del sistema. Los requerimientos nos orientan el desarrollo desde el inicio y permiten al equipo entender y priorizar lo que realmente necesita el usuario.
 
 Para alcanzar el siguiente estado en Requirements podemos realizar las siguientes medidas concretas:
-1. Incluir una lista con las funcionalidades
-2. Establecer criterios de aceptación iniciales para las funcionalidades
-3. Realizar una reunión con stakeholders
+1. Acordar el formato de requisitos
+2. Establecer criterios de aceptación iniciales
+3. Realizar un esquema de priorización
 
-* Way of Working: Es prioritario ya que la forma de trabajo define como el equipo se organiza y funciona para cumplir con los objetivos. Nos permite trabajar de forma coherente y permite al equipo adaptarse a cambios y mejorar continuamente.
+* Way of Working: Es esencial ya que la forma de trabajo define como el equipo se organiza y funciona para cumplir con los objetivos, si se trabaja mal, el resultado terminara mal. Este nos permite trabajar de forma coherente y permite al equipo adaptarse a cambios y mejorar continuamente.
 
 Para alcanzar el siguiente estado en Way of Working podemos realizar las siguientes medidas concretas:
-1. Definir una metodología base
-2. Definir roles y responsabilidades
-3. Establecer herramientas de trabajo
+1. Sistematizar la forma de trabajar
+2. Analizar las capacidades de los integrantes
 
 ### Riesgos
 1. Falta de tiempo 
