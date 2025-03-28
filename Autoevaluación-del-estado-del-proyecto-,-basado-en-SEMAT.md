@@ -21,3 +21,26 @@ Para alcanzar el siguiente estado en Way of Working podemos realizar las siguien
 3. Establecer herramientas de trabajo
 
 ### Riesgos
+1. Poca Productividad
+* Descripción: Este riesgo se refiere a no cumplir con los objetivos en el tiempo estimado, ya sea por mala coordinación u otras razones.
+* Objetivo afectado: El objetivo afectado por este riesgo es el de la productividad, ya que, influye en la calidad del producto y en el tiempo esperado de entrega.
+* Impacto: Medio
+* Probabilidad de Ocurrencia: Baja 
+* Medidas de Mitigación: Una forma de mitigación de este riesgo es hacer objetivos pequeños y fáciles para avanzar de manera segura en el desarrollo.
+* Estado de Riesgo: No activo
+
+2. Objetivos poco claros
+* Descripción: Este riesgo hace referencia a cuando la meta propuesta por el equipo al inicio de una etapa es ambigua, creando conflictos dentro del equipo de trabajo.
+* Objetivo afectado: El objetivo afectado por este riesgo es de la colaboración y productividad
+* Impacto: Alto
+* Probabilidad de Ocurrencia: Media
+* Medidas de Mitigación: Una forma de mitigación de este riesgo es crear objetivos fáciles de entender.
+* Estado de Riesgo: No activo
+
+3. Falta de tiempo
+* Descripción: Este riesgo se refiere a la escasez de tiempo dentro de los plazos puestos al inicio del desarrollo.
+* Objetivo afectado: El objetivo afectado por este riesgo es la coordinación y la organización dentro del equipo de trabajo.
+* Impacto: Alto
+* Probabilidad de Ocurrencia: Alto
+* Medidas de Mitigación: Una forma de mitigación de este riesgo es apoyándonos de algún software que cuente con calendarios y/o reuniones para cumplir con los plazos o crear un Diagrama de Gantt.
+* Estado de Riesgo: No activo.
