@@ -9,3 +9,4 @@
 * Reducción de tiempo de creación a 2 semanas o menos.
 * La IA puede identificar, filtrar y seleccionar contenido relevante para la creación de los boletines.
 * El cliente queda satisfecho con el producto entregado.
+* La plataforma categoriza los boletines correctamente.
