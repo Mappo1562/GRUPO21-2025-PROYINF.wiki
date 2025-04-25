@@ -6,6 +6,6 @@ IS H2.	Debido a la base de nuestro proyecto, solo debimos agregar que todas las 
 
 IS H3.	Para esta HU tuvimos unos desacuerdos al principio, pero después de conversar y definir una estrategia para atacar a la petición como equipo decidimos que el numero indicado es el **numero 3**.
 
-IS H4.	Para este caso también tuvimos desacuerdos, 
+IS H4.	Para este caso también tuvimos desacuerdos, pero estábamos de acuerdo que iba a ser mas difíciles que las anteriores, luego de un par de vueltas decidimos ponerle el **numero 5**.
 
 IS H5.	G
