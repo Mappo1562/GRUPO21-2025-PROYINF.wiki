@@ -9,3 +9,4 @@
 # Wiki grupo 21 (Ingeniería de Software)
 * [Autoevaluación del estado del proyecto, basado en SEMAT](Autoevaluación-SEMAT)
 * [Objetivos y criterios de éxito actualizados](objetivos-y-criterios-de-exito-actualizados)
+* [Requerimientos nuevos](requerimientos-nuevos)
