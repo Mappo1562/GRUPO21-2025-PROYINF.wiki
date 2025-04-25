@@ -4,7 +4,7 @@ IS H1.	  Esta HU ya esta incluida en el proyecto, pero para el ejercicio del Pla
 
 IS H2.	Debido a la base de nuestro proyecto, solo debimos agregar que todas las personas con el rol de bibliotecóloga puedan editar boletines que no estan listos para la entrega. Como equipo decidimos dedicarle el **numero 2**.
 
-IS H3.	Para esta HU 
+IS H3.	Para esta HU tuvimos unos desacuerdos al principio, pero después de conversar y definir una estrategia para atacar a la petición como equipo decidimos que el numero indicado es el **numero 3**.
 
 IS H4.	P
 
