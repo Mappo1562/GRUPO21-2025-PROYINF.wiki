@@ -2,7 +2,7 @@ En esta sección se explica el análisis de la Estimación de Historias de usuar
 
 IS H1.	  Esta HU ya esta incluida en el proyecto, pero para el ejercicio del Planning Poker no la consideramos hecha. El grupo consideraba que no había mucha dificultad para implementar roles, además lo consideramos base para nuestro proyecto. Por estas razones elegimos el **numero 2**.
 
-IS H2.	P
+IS H2.	Debido a la base de nuestro proyecto, solo debimos agregar que todas las personas con el rol de bibliotecóloga puedan editar boletines que no estan listos para la entrega. Como equipo decidimos dedicarle el **numero 2**.
 
 IS H3.	C
 
