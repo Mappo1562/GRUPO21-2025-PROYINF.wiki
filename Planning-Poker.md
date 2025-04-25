@@ -1,6 +1,6 @@
-En esta sección se explica el análisis de la Estimación de Historias de usuario
+En esta sección se explica el análisis de la Estimación de Historias de usuario. Hicimos uso de la escala de Fibonacci (1, 2, 3 5 y 8)
 
-IS H1.	R
+IS H1.	  Esta HU ya esta incluida en el proyecto, pero para el ejercicio del Planning Poker no la consideramos hecha. El grupo consideraba que no había mucha dificultad para implementar roles, además lo consideramos base para nuestro proyecto. Por estas razones elegimos el **numero 2**.
 
 IS H2.	P
 
