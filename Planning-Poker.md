@@ -1,11 +1,11 @@
 En esta sección se explica el análisis de la Estimación de Historias de usuario
 
-1.	R
+IS H1.	R
 
-2.	P
+IS H2.	P
 
-3.	C
+IS H3.	C
 
-4.	P
+IS H4.	P
 
-5.	G
+IS H5.	G
