@@ -4,9 +4,13 @@
 * El producto final debe asegurar que los boletines generados sean coherentes y, se alineen con los estándares de la empresa.
 * El proyecto debe desarrollar e implementar una plataforma que recopile de forma autónoma el contenido necesario para el boletín.
 * El proyecto debe recopilar y procesar datos para la creación de boletines.
+* El proyecto final debe permitir la configuración y validación de roles.
+* El proyecto debe permitir la categorización de boletines por parte de las bibliotecólogas.
 
 ### Criterios de éxito:
 * Reducción de tiempo de creación a 2 semanas o menos.
 * La IA puede identificar, filtrar y seleccionar contenido relevante para la creación de los boletines.
 * El cliente queda satisfecho con el producto entregado.
 * La plataforma categoriza los boletines correctamente.
+* La plataforma permite la creación y asignación de roles.
+* Las bibliotecólogas pueden reabrir y modificar los boletines creados.
