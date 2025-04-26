@@ -8,6 +8,6 @@
 
 # Wiki grupo 21 (Ingeniería de Software)
 * [Autoevaluación del estado del proyecto, basado en SEMAT](Autoevaluación-SEMAT)
-* [Objetivos y criterios de éxito actualizados](objetivos-y-criterios-de-exito-actualizados)
+* [Proceso descrito por el cliente](proceso-cliente)
 * [Requerimientos nuevos](requerimientos-nuevos)
 * [Planning Poker](planning-poker)
