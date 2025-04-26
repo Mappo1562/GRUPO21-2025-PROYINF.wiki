@@ -5,7 +5,9 @@
 * El proyecto debe desarrollar e implementar una plataforma que recopile de forma autónoma el contenido necesario para el boletín.
 * El proyecto debe recopilar y procesar datos para la creación de boletines.
 * El proyecto final debe permitir la configuración y validación de roles.
-* El proyecto debe permitir la categorización de boletines por parte de las bibliotecólogas.
+* El proyecto debe publicar/distribuir los boletines en diferentes formatos.
+* El proyecto debe tener control de acceso, buscando mas seguridad.
+
 
 ### Criterios de éxito:
 * Reducción de tiempo de creación a 2 semanas o menos.
@@ -14,3 +16,5 @@
 * La plataforma categoriza los boletines correctamente.
 * La plataforma permite la creación y asignación de roles.
 * Las bibliotecólogas pueden reabrir y modificar los boletines creados.
+* Personas sin cuenta no pueden ingresar.
+
