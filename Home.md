@@ -11,4 +11,4 @@
 * [Proceso descrito por el cliente](proceso-cliente)
 * [Requerimientos nuevos](requerimientos-nuevos)
 * [Planning Poker](planning-poker)
-* [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
+* [Actores relevantes, Diagrama de Contexto, Modelo de Dominio](Actualización)
