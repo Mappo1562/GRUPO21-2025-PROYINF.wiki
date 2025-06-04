@@ -1,4 +1,4 @@
-### Flexibilidad del sistema para soportar múltiples plantillas personalizables.  
+### 1-. Flexibilidad del sistema para soportar múltiples plantillas personalizables.  
 Este concern impacta en la calidad a modo de 
 * Modificabilidad agregar nuevas plantillas sin alterar el programa base.
 * Usabilidad los usuarios podran crear y modificar las plantillas sin conocimientos técnicos.
@@ -6,7 +6,7 @@ Este concern impacta en la calidad a modo de
 
 
 En lo que a arquitectura respecta, se tendrá que implementar una funcionalidad, donde se pueda gestionar todo lo respectivo a las plantillas.
-### Capacidad de controlar los accesos a partir de distintos roles.  
+### 2-. Capacidad de controlar los accesos a partir de distintos roles.  
 Este concern impacta en la calidad a modo de 
 * Seguridad solo le dará acceso a las personas con el rol correspondiente.  
 * Integridad solo las personas con una cuenta y con un rol podrán acceder a parte del software.
@@ -14,6 +14,6 @@ Este concern impacta en la calidad a modo de
  
 
 En lo que a arquitectura respecta, se tendrá que implementar una funcionalidad, donde se pueda gestionar todo lo respectivo a los roles y además crear cada vista que se tendrá dependiendo de el rol de la cuenta, también se tendrá que implementar un login para verificar que cierto usuario realmente tiene un rol
-### Integración con fuentes de datos confiables.
+### 3-. Integración con fuentes de datos confiables.
 
 
