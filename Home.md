@@ -13,3 +13,5 @@
 * [Planning Poker](planning-poker)
 * [Actores relevantes, Diagrama de Contexto, Modelo de Dominio](Actualización)
 * [Resumen hito 3](Hito-3)
+## Hito 4
+* [Concerns](concerns)
