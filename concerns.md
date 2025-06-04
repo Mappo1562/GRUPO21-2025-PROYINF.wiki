@@ -15,5 +15,11 @@ Este concern impacta en la calidad a modo de
 
 En lo que a arquitectura respecta, se tendrá que implementar una funcionalidad, donde se pueda gestionar todo lo respectivo a los roles y además crear cada vista que se tendrá dependiendo de el rol de la cuenta, también se tendrá que implementar un login para verificar que cierto usuario realmente tiene un rol
 ### 3-. Integración con fuentes de datos confiables.
+Este concern impacta en la calidad a modo de 
+* Confiabilidad ya que se trabajara con datos revisados y específicos.  
+* Correcto, ayuda a que los boletines no tengan errores a causa de una mala fuente.
+* Mantenibilidad si se quiere agregar otra fuente, el cambio no debe ser tan grande.  
+ 
 
+En lo que a arquitectura respecta, se tendrá que implementar una manera de validar los datos, con cierta tolerancia a fallos e integridad de los datos
 
