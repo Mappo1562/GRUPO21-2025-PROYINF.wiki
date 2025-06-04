@@ -8,7 +8,7 @@ En lo que a arquitectura respecta, se tendrá que implementar una funcionalidad,
 Este concern impacta en la calidad a modo de 
 * Seguridad solo le dará acceso a las personas con el rol correspondiente  
 * Integridad solo las personas con una cuenta y con un rol podrán acceder a parte del software
-* Flexibilidad si se quiere agregar un rol distinto, no es necesario hacer un cambio muy grande
+* Flexibilidad si se quiere agregar un rol distinto, no es necesario hacer un cambio muy grande  
 En lo que a arquitectura respecta, se tendrá que implementar una funcionalidad, donde se pueda gestionar todo lo respectivo a los roles y además crear cada vista que se tendrá dependiendo de el rol de la cuenta, también se tendrá que implementar un login para verificar que cierto usuario realmente tiene un rol
 ### Integración con fuentes de datos confiables.
 
