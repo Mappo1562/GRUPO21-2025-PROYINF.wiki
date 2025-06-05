@@ -6,4 +6,4 @@ HU 3:
 HU 4: 
 
 
-HU 1: 
+HU 1: Esta historia de usuario ya esta ajustada a los concerns que encontramos y los test también están acorde. No es necesaria una actualización 
