@@ -22,7 +22,7 @@ A favor: En contraparte, los usuarios finales podrán diseñar y editar plantill
 2. Riesgos asociados
 
 Al generar un editor de plantillas, este puede crear una sobrecarga en la CPU de quien lo utiliza. En momentos de alta demanda el sistema podría degrada­r tiempos de respuesta o incluso caer.
-
+  
 ### 2-. Capacidad de controlar los accesos a partir de distintos roles.  
 Este concern impacta en la calidad a modo de:
 * Seguridad solo le dará acceso a las personas con el rol correspondiente.  
@@ -47,7 +47,7 @@ A favor: Existe seguridad e integridad en la plataforma al revisar que le corres
 2. Riesgos asociados
 
 El riesgo asociado es justamente la degradación del rendimiento ante alta concurrencia. Si en un momento dado existe mucho volumen de gente, se puede generar una sobrecarga y aumentar drásticamente los tiempos de respuesta.
-
+  
 ### 3-. Integración con fuentes de datos confiables.
 Este concern impacta en la calidad a modo de:
 * Confiabilidad ya que se trabajara con datos revisados y específicos.
