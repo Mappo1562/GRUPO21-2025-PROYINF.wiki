@@ -1,4 +1,4 @@
-### 1-. Flexibilidad del sistema para soportar múltiples plantillas personalizables.  
+## 1-. Flexibilidad del sistema para soportar múltiples plantillas personalizables.  
 Este concern impacta en la calidad a modo de:
 * Modificabilidad agregar nuevas plantillas sin alterar el programa base.
 * Usabilidad los usuarios podran crear y modificar las plantillas sin conocimientos técnicos.
@@ -26,7 +26,7 @@ Al generar un editor de plantillas, este puede crear una sobrecarga en la CPU de
 
 ***
 
-### 2-. Capacidad de controlar los accesos a partir de distintos roles.  
+## 2-. Capacidad de controlar los accesos a partir de distintos roles.  
 Este concern impacta en la calidad a modo de:
 * Seguridad solo le dará acceso a las personas con el rol correspondiente.  
 * Integridad solo las personas con una cuenta y con un rol podrán acceder a su parte del software.
@@ -54,7 +54,7 @@ El riesgo asociado es justamente la degradación del rendimiento ante alta concu
 
 ***
 
-### 3-. Integración con fuentes de datos confiables.
+## 3-. Integración con fuentes de datos confiables.
 Este concern impacta en la calidad a modo de:
 * Confiabilidad ya que se trabajara con datos revisados y específicos.
 * Correcto, ayuda a que los boletines no tengan errores a causa de una mala fuente.
