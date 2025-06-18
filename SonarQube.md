@@ -18,4 +18,5 @@ Luego de revisar el Software con SonarQube, se hicieron los siguientes cambios e
  - agregar titulo en el head
 
 Los errores que quedan en Maintainability son porque el parámetro request no esta utilizado, pero como se esta trabajando con django es imposible quitar ese parámetro. 
-Por otro lado hay varios Security hotspots que quedaron, los cuales son para verificar si los tipos de solicitudes son seguras o no, es decir, necesitaremos asegurar que si una vista utiliza GET, utilice este y no un POST por ejemplo, esto se puede hacer agregando @require_GET arriba de la función de la vista.
+Por otro lado hay varios Security hotspots que quedaron, los cuales son para verificar si los tipos de solicitudes son seguras o no, es decir, necesitaremos asegurar que si una vista utiliza GET, utilice este y no un POST por ejemplo, esto se puede hacer agregando @require_GET arriba de la función de la vista. 
+En las imágenes no se adjuntan todos los errores, no se consideran los que son idénticos en distintas partes del programa.
