@@ -1,0 +1,1 @@
+SonarQube -> 30 min
