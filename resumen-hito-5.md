@@ -1,1 +1,1 @@
-SonarQube -> 30 min -> se agrego una nueva libreria, leer reglas de uso en README-analisis_y_diseño_software.md
+SonarQube -> 240 min -> se agrego una nueva libreria, leer reglas de uso en README-analisis_y_diseño_software.md
