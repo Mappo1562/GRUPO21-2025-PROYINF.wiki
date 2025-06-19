@@ -1,4 +1,4 @@
-La escala que consideramos para la estimación de HU de este hito fue de: 1, 2, 3, 5, 8, 13, 21:
+La escala que consideramos para la estimación de HU de este hito fue de 1, 2, 3, 5, 8, 13, 21
 
 IS H1 para esta HU consideramos mantener la estimación anterior ya que en el hito 2 ya se había considerado la dificultad real de esta HU debido a que estaba implementada. Por esto se mantiene el número 2. 
 
