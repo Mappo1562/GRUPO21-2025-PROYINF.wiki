@@ -21,3 +21,4 @@
 * [Inspeccion con SonarQube](SonarQube)
 * [Resumen Hito 5](resumen-hito-5)
 * [Pruebas de carga con Apache JMeter](pruebas-de-carga-con-apache-jmeter)
+* [Re-Estimacion de HUs](Re‐Estimación-de-HUs)
