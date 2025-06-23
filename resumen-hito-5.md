@@ -1,1 +1,3 @@
-SonarQube -> 240 min -> se agrego una nueva libreria, leer reglas de uso en README-analisis_y_diseño_software.md
+* Para la inspección con SonarQube tardamos aproximadamente 240 min, para resolver algunos problemas se agrego una nueva librería, leer reglas de uso en README-analisis_y_diseño_software.md, las imágenes se encuentran en la carpeta inspections/ del código.
+* Para las pruebas de carga tardamos aproximadamente 180 min, el grafico se encuentra en la carpeta loadtest/ del código.
+* Para la Re-estimación de HUs tardamos aproximadamente 60 minutos.
