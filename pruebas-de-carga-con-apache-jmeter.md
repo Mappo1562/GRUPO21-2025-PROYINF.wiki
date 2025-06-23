@@ -15,5 +15,6 @@ y los path usados fueron
 * para ver la pestaña de eliminar usuario: /delete_user/
 
 los resultados en loadtests/ corresponden a ver el detalle del boletín 15, en este se ve que no pasa del orden de milisegundos por ende seta dentro de los resultados esperados (menos de 1 segundo), se cree que esto es porque no existen muchos boletines en la base de datos, por ende es muy fácil buscarlos.
+
 ---
 También se intento eliminar la cuenta de algún usuario pero no supimos como hacer el get previo para obtener el csrf token que usa django
